@@ -4,5 +4,5 @@ QuoteDB is a system for structured storage and management of documents and infor
 The core idea is to organize documents using a hierarchical category tree and attach descriptive
 metadata to support later retrieval.
 
-[Categories](Cetegories)
+[Categories](Categories)
 
